@@ -621,6 +621,80 @@ footer.fnotes code{font-family:ui-monospace,monospace;font-size:11.5px;color:var
   .flow-demo[open] .body{display:grid!important}
   details:not([open]) .body{display:none}
 }
+
+
+/* CLIENT BRIEF SUMMARY */
+.client-brief{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-xl);box-shadow:var(--shadow-md);padding:34px;margin-bottom:18px}
+.brief-head{max-width:940px;padding-bottom:20px;margin-bottom:22px;border-bottom:1px solid var(--border)}
+.brief-kicker{display:inline-flex;align-items:center;padding:5px 10px;border-radius:999px;background:var(--primary-soft);color:var(--primary);font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;margin-bottom:12px}
+.brief-head h1{margin:0 0 12px;font-size:clamp(30px,4vw,46px);line-height:1.05;letter-spacing:-.03em}
+.brief-lead{margin:0;color:var(--text-2);font-size:17px;line-height:1.65;max-width:860px}
+.brief-story{max-width:940px}
+.brief-section{padding:17px 0;border-bottom:1px solid var(--border)}
+.brief-section:last-child{border-bottom:0}
+.brief-section h2{margin:0 0 7px;font-size:17px;line-height:1.25;letter-spacing:-.01em}
+.brief-section p{margin:0;color:var(--text-2);font-size:15px;line-height:1.65}
+.brief-list{display:grid;gap:7px;margin:0;padding:0;list-style:none;color:var(--text-2);font-size:15px;line-height:1.55}
+.brief-list li{position:relative;padding-left:18px}
+.brief-list li:before{content:"";position:absolute;left:0;top:.67em;width:7px;height:7px;border-radius:50%;background:var(--primary)}
+.brief-results{margin-top:28px;padding-top:24px;border-top:1px solid var(--border)}
+.brief-results-head{max-width:780px;margin-bottom:16px}
+.brief-results-head h2{margin:0 0 6px;font-size:22px;letter-spacing:-.02em}
+.brief-results-head p{margin:0;color:var(--text-3);font-size:14px;line-height:1.55}
+.result-flow{display:grid;gap:14px}
+.traffic-card{border:1px solid var(--border);border-radius:var(--radius-lg);background:var(--surface);overflow:hidden}
+.traffic-card-head{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:start;padding:18px 18px 8px}
+.traffic-card h3,.engine-box h3,.search-result h3,.metric-card h3{margin:0;font-size:16px;letter-spacing:-.01em}
+.traffic-card p,.engine-box p,.search-result p,.metric-card p{margin:6px 0 0;color:var(--text-3);font-size:13px;line-height:1.45}
+.growth-badge{display:inline-flex;align-items:center;justify-content:center;min-height:30px;padding:0 11px;border-radius:999px;background:var(--good-soft);color:#047857;font-size:13px;font-weight:700;white-space:nowrap}
+.traffic-chart{display:grid;grid-template-columns:minmax(0,1fr) 210px;gap:18px;align-items:center;padding:4px 18px 18px}
+.traffic-values{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.value-box{padding:13px;border:1px solid var(--border);border-radius:var(--radius-md);background:var(--surface-2)}
+.value-box span{display:block;color:var(--text-3);font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.04em}
+.value-box strong{display:block;margin-top:5px;font-size:25px;line-height:1;font-weight:700;font-feature-settings:"tnum"}
+.value-box em{display:block;margin-top:5px;color:var(--text-3);font-size:12px;font-style:normal}
+.mini-line{width:100%;height:108px}
+.mini-line .axis{stroke:var(--border-2);stroke-width:1}
+.mini-line .area{fill:var(--primary-wash)}
+.mini-line .line{fill:none;stroke:var(--primary);stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+.mini-line .dot{fill:var(--primary)}
+.mini-line text{fill:var(--text-3);font-size:12px;font-weight:600}
+.engine-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.engine-box{border:1px solid var(--border);border-radius:var(--radius-lg);background:var(--surface);overflow:hidden}
+.engine-box-head{padding:16px 16px 0}
+.engine-metrics{display:grid;gap:10px;padding:14px 16px 16px}
+.metric-card{border:1px solid var(--border);border-radius:var(--radius-md);background:var(--surface-2);overflow:hidden}
+.metric-card-body{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:center;padding:12px}
+.metric-point span{display:block;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.04em}
+.metric-point strong{display:block;margin-top:4px;font-size:28px;line-height:1;font-weight:700;font-feature-settings:"tnum"}
+.metric-point em{display:block;margin-top:4px;color:var(--text-3);font-size:12px;font-style:normal}
+.metric-point.before span,.metric-point.before strong{color:var(--bad)}
+.metric-point.after span,.metric-point.after strong{color:#047857}
+.metric-arrow{color:var(--text-3);font-size:18px}
+.metric-note{padding:9px 12px;background:var(--good-soft);color:#047857;font-size:12px;font-weight:700;font-style:italic}
+.result-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.result-card{border:1px solid var(--border);border-radius:var(--radius-lg);background:var(--surface);padding:16px}
+.result-card h3{margin:0 0 12px;font-size:16px}
+.result-card .big{display:block;font-size:34px;line-height:1;font-weight:700;font-feature-settings:"tnum";letter-spacing:-.03em}
+.result-card .muted{display:block;margin-top:6px;color:var(--text-3);font-size:13px;line-height:1.4}
+.search-result{display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,.75fr);gap:18px;align-items:start;border:1px solid var(--border);border-radius:var(--radius-lg);background:var(--surface);padding:16px}
+.result-table{width:100%;border-collapse:separate;border-spacing:0;border:1px solid var(--border);border-radius:var(--radius-md);overflow:hidden;font-size:13px}
+.result-table th,.result-table td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--border)}
+.result-table th{background:var(--surface-2);color:var(--text-3);font-size:11px;text-transform:uppercase;letter-spacing:.04em}
+.result-table tr:last-child td{border-bottom:0}
+.result-table td:last-child{text-align:right;font-weight:700;font-feature-settings:"tnum"}
+.result-table .accent td{background:var(--good-wash);color:#047857}
+.details-toggle-wrap{display:flex;justify-content:center;margin:18px 0 28px}
+.details-toggle{min-height:54px;border:0;border-radius:14px;padding:0 30px;background:var(--primary);color:#fff;font-weight:700;font-size:15px;box-shadow:0 12px 28px rgba(124,92,255,.24);cursor:pointer}
+.details-toggle:hover{background:var(--primary-2)}
+.details-toggle:focus-visible{outline:3px solid var(--primary-soft);outline-offset:3px}
+.details-report{margin-top:20px}
+.details-report[hidden]{display:none!important}
+@media (max-width:900px){.client-brief{padding:24px}.traffic-chart,.search-result{grid-template-columns:1fr}.engine-grid,.result-grid{grid-template-columns:1fr}.traffic-values{grid-template-columns:1fr}.mini-line{height:96px}}
+@media (max-width:560px){.client-brief{padding:20px;border-radius:var(--radius-lg)}.brief-head h1{font-size:30px}.brief-lead{font-size:15px}.metric-card-body{grid-template-columns:1fr;gap:8px}.metric-arrow{display:none}.traffic-card-head{grid-template-columns:1fr}.growth-badge{justify-self:start}.value-box strong{font-size:23px}}
+@media print{.details-toggle-wrap{display:none!important}.details-report[hidden]{display:block!important}.client-brief{break-inside:avoid;box-shadow:none}}
+/* END CLIENT BRIEF SUMMARY */
+
 </style>
 </head>
 <body>
@@ -642,6 +716,100 @@ footer.fnotes code{font-family:ui-monospace,monospace;font-size:11.5px;color:var
 </header>
 
 <div class="page">
+
+  <!-- CLIENT BRIEF START -->
+  <section class="client-brief" id="client-summary">
+    <header class="brief-head">
+      <span class="brief-kicker">Апрель 2026</span>
+      <h1>Сварсиб: коротко о работе за месяц</h1>
+      <p class="brief-lead">В апреле усиливали раздел «Металлообработка»: привели страницы к понятной структуре, добавили цены, ответы на вопросы и описания для поисковой выдачи. Часть страниц уже опубликована, часть подготовлена к запуску.</p>
+    </header>
+
+    <div class="brief-story">
+      <section class="brief-section">
+        <h2>Что было сделано</h2>
+        <p>Обновили основной раздел и страницы услуг по металлообработке: переписали тексты, добавили цены «от», ответы на вопросы и описания для поисковой выдачи. Подготовили ещё 12 страниц, которые можно публиковать после согласования.</p>
+      </section>
+      <section class="brief-section">
+        <h2>Зачем это делали</h2>
+        <p>Покупатель ищет конкретную услугу: гибку металла, лазерную резку, рубку, окраску. Отдельные страницы помогают сразу попасть на нужный ответ, а не разбираться в общем разделе.</p>
+      </section>
+      <section class="brief-section">
+        <h2>Что это даст дальше</h2>
+        <ul class="brief-list">
+          <li>сайт сможет чаще показываться по точным коммерческим запросам;</li>
+          <li>новые страницы закроют спрос, который раньше не получал отдельной посадочной;</li>
+          <li>цены, ответы на вопросы и понятные заголовки помогут быстрее доводить посетителя до заявки.</li>
+        </ul>
+      </section>
+      <section class="brief-section">
+        <h2>Какой результат уже виден</h2>
+        <p>По разделу «Металлообработка» в Яндексе стало больше запросов на первой странице. Появились запросы в топ-3, которых в феврале не было.</p>
+      </section>
+      <section class="brief-section">
+        <h2>Что будем делать дальше</h2>
+        <p>Согласовать и опубликовать подготовленные страницы, связать их с основным разделом и следить, какие услуги быстрее растут по позициям и заявкам.</p>
+      </section>
+    </div>
+
+    <section class="brief-results" aria-label="Ключевые цифры">
+      <div class="brief-results-head">
+        <h2>Цифры и было-стало</h2>
+        <p>Ниже - только ключевые цифры. Подробные графики, карточки страниц и таблицы раскрываются кнопкой ниже.</p>
+      </div>
+      <div class="result-flow">
+        <article class="traffic-card">
+          <div class="traffic-card-head">
+            <div>
+              <h3>Раздел «Металлообработка»</h3>
+              <p>Рост по группе запросов, над которой работали в апреле.</p>
+            </div>
+            <span class="growth-badge">19 из 23 в топ-10</span>
+          </div>
+          <div class="traffic-chart">
+            <div class="traffic-values">
+              <div class="value-box"><span>опубликовано</span><strong>7</strong><em>страниц в разделе</em></div>
+              <div class="value-box"><span>готово</span><strong>12</strong><em>страниц к запуску</em></div>
+              <div class="value-box"><span>результат</span><strong>83%</strong><em>запросов в топ-10</em></div>
+            </div>
+            <svg class="mini-line" viewBox="0 0 240 108" aria-hidden="true">
+              <line class="axis" x1="16" y1="82" x2="224" y2="82"></line>
+              <line class="axis" x1="16" y1="38" x2="224" y2="38"></line>
+              <path class="area" d="M22 72 L94 64 L164 48 L218 30 L218 84 L22 84 Z"></path>
+              <polyline class="line" points="22,72 94,64 164,48 218,30"></polyline>
+              <circle class="dot" cx="22" cy="72" r="4"></circle><circle class="dot" cx="218" cy="30" r="4"></circle>
+              <text x="16" y="102">февраль</text><text x="174" y="102">апрель</text>
+            </svg>
+          </div>
+        </article>
+        <div class="engine-grid">
+          <article class="engine-box">
+            <div class="engine-box-head"><h3>Яндекс: первая страница</h3><p>Запросы по металлообработке в топ-10.</p></div>
+            <div class="engine-metrics">
+              <div class="metric-card"><div class="metric-card-body"><div class="metric-point before"><span>было</span><strong>6</strong><em>из 23</em></div><div class="metric-arrow">→</div><div class="metric-point after"><span>стало</span><strong>19</strong><em>из 23</em></div></div><div class="metric-note">+13 запросов на первой странице</div></div>
+            </div>
+          </article>
+          <article class="engine-box">
+            <div class="engine-box-head"><h3>Яндекс: верх топа</h3><p>Запросы, которые поднялись в первые три позиции.</p></div>
+            <div class="engine-metrics">
+              <div class="metric-card"><div class="metric-card-body"><div class="metric-point before"><span>было</span><strong>0</strong><em>в топ-3</em></div><div class="metric-arrow">→</div><div class="metric-point after"><span>стало</span><strong>7</strong><em>в топ-3</em></div></div><div class="metric-note">появились первые сильные позиции</div></div>
+            </div>
+          </article>
+        </div>
+        <div class="result-grid">
+          <article class="result-card"><h3>Видимость в Яндексе</h3><span class="big">9 → 20</span><span class="muted">запросов из 23 видны в поиске</span></article>
+          <article class="result-card"><h3>Что ждёт согласования</h3><span class="big">12</span><span class="muted">подготовленных страниц можно добавлять на сайт</span></article>
+        </div>
+      </div>
+    </section>
+  </section>
+  <!-- CLIENT BRIEF END -->
+  <div class="details-toggle-wrap">
+    <button class="details-toggle" id="details-toggle" type="button" aria-expanded="false" aria-controls="details-report">Подробный отчёт</button>
+  </div>
+  <!-- DETAILS REPORT START -->
+  <div id="details-report" class="details-report" hidden>
+
 
   <nav class="tab-nav" role="tablist">
     <button class="tab active" role="tab" data-tab="report" aria-selected="true">
@@ -1258,6 +1426,8 @@ footer.fnotes code{font-family:ui-monospace,monospace;font-size:11.5px;color:var
 
   </section>
 
+  </div>
+  <!-- DETAILS REPORT END -->
 </div>
 
 <script>
@@ -1955,6 +2125,33 @@ window.addEventListener('resize', () => {
     const inst = echarts.getInstanceByDom(el); if (inst) inst.resize();
   });
 });
+
+
+/* DETAILS TOGGLE */
+function setupDetailsToggle(){
+  const button=document.getElementById('details-toggle');
+  const report=document.getElementById('details-report');
+  if(!button||!report)return;
+  button.addEventListener('click',()=>{
+    const opening=report.hidden;
+    report.hidden=!opening;
+    button.setAttribute('aria-expanded',String(opening));
+    button.textContent=opening?'Скрыть подробный отчёт':'Подробный отчёт';
+    if(opening){
+      requestAnimationFrame(()=>{
+        window.dispatchEvent(new Event('resize'));
+        if(window.echarts){
+          document.querySelectorAll('.chart').forEach(el=>{
+            const inst=echarts.getInstanceByDom(el);
+            if(inst) inst.resize();
+          });
+        }
+      });
+    }
+  });
+}
+window.addEventListener('DOMContentLoaded',setupDetailsToggle);
+/* END DETAILS TOGGLE */
 </script>
 </body>
 </html>
